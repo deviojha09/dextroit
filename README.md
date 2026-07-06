@@ -1,6 +1,6 @@
 # Dextroit
 
-Dextroit is a production-oriented GitHub App that reviews pull requests and posts focused, actionable review comments.
+Dextroit is an LLM-powered, production-oriented GitHub App that reviews pull requests and posts focused, actionable review comments.
 
 ## What It Does
 
